@@ -258,7 +258,7 @@ StarCore continues to serve applications in key focus areas:
 - **Intelligent deduction**: Based on tens of millions of system state-chain records, builds dynamic deduction and verification capabilities for multi-source heterogeneous cyberspace behaviors, supporting risk prediction and verification for full-link behaviors such as software code, network traffic, system commands, and agent trajectories.
 - **Autonomous governance**: Breaks through the native security-defense boundaries of internationally advanced large models, builds an intelligent defense system covering 100+ types of high-risk malicious dialogue attack scenarios, and enables continuous perception, dynamic defense, and autonomous governance during AI application runtime.
 
-https://github.com/user-attachments/assets/4a38c68c-9223-469b-b197-6dcd499f91ec
+https://github.com/user-attachments/assets/2c8ecfc7-d30f-45b7-b5f0-c76f056e6cad
 
 ## Contributing
 
