@@ -17,7 +17,6 @@
 <p align="center">
   <a href="#news">News</a> •
   <a href="#model-introduction">Model Introduction</a> •
-  <a href="#technical-route">Technical Route</a> •
   <a href="#evaluation-results">Evaluation Results</a> •
   <a href="#quick-start">Quick Start</a> •
   <a href="#application-scenarios">Application Scenarios</a>
